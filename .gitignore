@@ -2,3 +2,4 @@
 training_output/
 .idea/
 *.ipynb
+src/LLM-lab2-team1.py
